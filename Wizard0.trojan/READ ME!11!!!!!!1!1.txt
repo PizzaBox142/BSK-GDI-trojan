@@ -1,0 +1,7 @@
+The virus created only for virtual machines. Don't use this on real PC.
+I am not responsible for your device. You are voluntarily running malware. OPEN FILE
+AS AN ADMINISTRATOR
+Fun fact: The virus was written in python 3.13
+
+
+                                                     --PizzaBox142
